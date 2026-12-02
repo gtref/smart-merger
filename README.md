@@ -1,4 +1,4 @@
-# SmartMerge
+# SmartMerge - NOTE This project is no longer maintained.
 Your git cli's best friend.
 
 [![Socket Badge](https://badge.socket.dev/npm/package/smart-merge-cli/latest)](https://badge.socket.dev/npm/package/smart-merge-cli/latest)
